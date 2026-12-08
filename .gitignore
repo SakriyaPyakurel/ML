@@ -5,3 +5,4 @@ automated_ml/pycaret_env/
 automated_ml/logs.log
 supervised_learning/*.csv
 supervised_learning/tuned_models/
+supervised_learning/cnn/directml-env/
